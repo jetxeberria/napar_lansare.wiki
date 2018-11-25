@@ -30,29 +30,12 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 ## 2. Fundaciones Tecnológicas
 
 - [Aditech Corporación Tecnológica]()
-Tiene 4 grandes áreas [(fuente)](https://github.com/jetxeberria/napar_lansare/blob/master/docs/noticia_Creacion_de_Aditech.pdf):
 
-| Área | Centros tractores |
-| ---- | ----------------- |
-| Energía | CENER |
-| Agroalimentación | CNTA |
-| | Instituto Lactológico de Lekumberri |
-| | EVENA (Estación de Viticultura y Enología de Navarra) |
-| Industria | CEMITEC |
-| Biomedicina | CIMA |
-| | NAVARRA BIOMED |
 
-## 3. Instrumentos financieros
+## 3. [Instrumentos financieros](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#index)
 
-- [Sodena]()  
-(fuente: [sodena](http://www.sodena.com/index.php/es/quienes-somos.html))  
-Instrumento financiero del Gobierno de Navarra para el desarrollo empresarial. Sociedad limitada única participada por su socio único [CPEN - Corporación Pública Empresarial de Navarra](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#cpen-web). dependiente este último del Gobierno de Navarra.
+- [Sodena](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#31-sodena-web)  
 
-Formado en 2011 es la fusión de 4 sociedades públicas del Gobierno de Navarra:
-- Sociedad de Desarrollo de Navarra, S.A.
-- NAFINCO, S.A.
-- NGA, S.A.
-- Fondo Jóvenes Empresarios Navarros, S.A. 
 
 ## [4. Sociedades](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#index)
 - [CPEN - Corporación Pública Empresarial de Navarra](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#cpen-web)

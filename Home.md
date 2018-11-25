@@ -27,7 +27,7 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 
 ## 3. [Instrumentos financieros](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#index)
 
-- [Sodena](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#31-sodena-web)  
+- [Sodena](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#31-sodena)  
 
 
 ## 4. [Sociedades](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#index)

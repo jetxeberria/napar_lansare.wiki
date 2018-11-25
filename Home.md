@@ -17,15 +17,8 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 - [CENER - Centro Nacional de Energías Renovables](http://www.cener.com/)  
 - [CIMA - Centro de Investigación Médica Aplicada](https://cima.unav.edu/)  
 - [NAITEC - Centro de Automoción y Mecatrónica](http://www.naitec.es/)  
-  - Antes: [CEMITEC - Centro Multidisciplinar de Tecnologías para la Industria](http://cemitec.com/)  
-    - Antes: CITEAN - Centro de Innovación Tecnológica de Automoción de Navarra
-    - & FideNa Nanotech - Fundación para la Investigación y Desarrollo de la Nanotecnología en Navarra. < 2011
-    - & CTEL - Centro Tecnológico Miguel Elía
-    - & FIDIMA - Fundación de Investigación, Desarrollo e Innovación en Medio Ambiente  
-    - & [CEMITEC - Centro Multidisciplinar de Tecnologías para la Industria](http://cemitec.com/)  
-
-[CNTA - Centro Nacional de Tecnología y Seguridad Alimentaria](https://www.cnta.es/)  
-[IdAB - Instituto de Agrobiotecnología. Agrobioteknologiako Institutoa](http://idab.es/)
+- [CNTA - Centro Nacional de Tecnología y Seguridad Alimentaria](https://www.cnta.es/)  
+- [IdAB - Instituto de Agrobiotecnología. Agrobioteknologiako Institutoa](http://idab.es/)
 
 ## 2. [Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki/2.-fundaciones-tecnologicas#index)
 

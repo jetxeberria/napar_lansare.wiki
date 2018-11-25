@@ -22,7 +22,7 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 
 ## 2. [Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki/2.-fundaciones-tecnologicas#index)
 
-- [Aditech Corporación Tecnológica]()
+- [Aditech Corporación Tecnológica](https://github.com/jetxeberria/napar_lansare/wiki/2.-fundaciones-tecnologicas#21-aditech)
 
 
 ## 3. [Instrumentos financieros](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#index)

@@ -1,9 +1,9 @@
 * [1. Home](https://github.com/jetxeberria/napar_lansare/wiki/)    
 * [2. Index]()  
 ---
-* [1. Napar Lan-sare](https://github.com/jetxeberria/napar_lansare/wiki/centros-tecnologicos)  
-  * [1.1 Centros Tecnológicos](https://github.com/jetxeberria/napar_lansare/wiki/centros-tecnologicos)  
-  * [1.2 Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki/fundaciones-tecnologicas)  
+* [1. Napar Lan-sare](https://github.com/jetxeberria/napar_lansare/wiki#napar-lan-sare)  
+  * [1.1 Centros Tecnológicos](https://github.com/jetxeberria/napar_lansare/wiki#centros-tecnol%C3%B3gicos)  
+  * [1.2 Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki#fundaciones-tecnol%C3%B3gicas)  
 ---
 
 # Napar Lan-sare

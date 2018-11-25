@@ -1,5 +1,5 @@
 * [A. Home](https://github.com/jetxeberria/napar_lansare/wiki/)    
-* [B. Index](https://github.com/jetxeberria/napar_lansare/wiki/global-index)  
+* [B. Global Index](https://github.com/jetxeberria/napar_lansare/wiki/global-index)  
 ---
 #### Index
 * [Napar Lan-sare](https://github.com/jetxeberria/napar_lansare/wiki#napar-lan-sare)  

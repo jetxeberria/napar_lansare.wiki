@@ -11,14 +11,14 @@
 
 # Napar Lan-sare
 
-## 1. Centros Tecnológicos
+## 1. [Centros Tecnológicos](https://github.com/jetxeberria/napar_lansare/wiki/1.-centros-tecnologicos#index)
 Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectronica.navarra.es/GN.InstitutoEstadistica.Web/informacionestadistica.aspx?R=1&E=6)
 
-- [CENER - Centro Nacional de Energías Renovables](http://www.cener.com/)  
-- [CIMA - Centro de Investigación Médica Aplicada](https://cima.unav.edu/)  
-- [NAITEC - Centro de Automoción y Mecatrónica](http://www.naitec.es/)  
-- [CNTA - Centro Nacional de Tecnología y Seguridad Alimentaria](https://www.cnta.es/)  
-- [IdAB - Instituto de Agrobiotecnología. Agrobioteknologiako Institutoa](http://idab.es/)
+- [CENER - Centro Nacional de Energías Renovables](https://github.com/jetxeberria/napar_lansare/wiki/1.-centros-tecnologicos#11-cener)  
+- [CIMA - Centro de Investigación Médica Aplicada](https://github.com/jetxeberria/napar_lansare/wiki/1.-centros-tecnologicos#12-cima)  
+- [NAITEC - Centro de Automoción y Mecatrónica](https://github.com/jetxeberria/napar_lansare/wiki/1.-centros-tecnologicos#13-naitec)  
+- [CNTA - Centro Nacional de Tecnología y Seguridad Alimentaria](https://github.com/jetxeberria/napar_lansare/wiki/1.-centros-tecnologicos#14-cnta)  
+- [IdAB - Instituto de Agrobiotecnología. Agrobioteknologiako Institutoa](https://github.com/jetxeberria/napar_lansare/wiki/1.-centros-tecnologicos#15-idab)
 
 ## 2. [Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki/2.-fundaciones-tecnologicas#index)
 
@@ -30,7 +30,7 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 - [Sodena](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#31-sodena-web)  
 
 
-## [4. Sociedades](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#index)
+## 4. [Sociedades](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#index)
 - [CPEN - Corporación Pública Empresarial de Navarra](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#cpen-web)
 
 

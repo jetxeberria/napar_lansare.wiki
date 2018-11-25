@@ -27,7 +27,7 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 [CNTA - Centro Nacional de Tecnología y Seguridad Alimentaria](https://www.cnta.es/)  
 [IdAB - Instituto de Agrobiotecnología. Agrobioteknologiako Institutoa](http://idab.es/)
 
-## 2. Fundaciones Tecnológicas
+## 2. [Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki/2.-fundaciones-tecnologicas#index)
 
 - [Aditech Corporación Tecnológica]()
 

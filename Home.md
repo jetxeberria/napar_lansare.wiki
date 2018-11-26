@@ -32,10 +32,12 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 - [Sodena](https://github.com/jetxeberria/napar_lansare/wiki/3.-instrumentos-financieros#31-sodena)  
 
 
-## 4. [Sociedades](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#index)
+## 4. [Sociedades / Organizaciones](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#index)
 - [CPEN - Corporación Pública Empresarial de Navarra](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#cpen-web)
 
 - [CEN: Confederación de Empresarios de Navarra](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#42-cen)
+
+- [FIN: Fundación Industrial Navarra](https://github.com/jetxeberria/napar_lansare/wiki/4.-Sociedades#43-fin)
 
 ## 5. [Clusters](https://github.com/jetxeberria/napar_lansare/wiki/5.-clusters#index)
 - [RedNac - Red Navarra de Clusters](https://github.com/jetxeberria/napar_lansare/wiki/5.-clusters#50-rednac)

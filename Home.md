@@ -7,6 +7,8 @@
   * [2. Fundaciones Tecnológicas](https://github.com/jetxeberria/napar_lansare/wiki#2-fundaciones-tecnol%C3%B3gicas)  
   * [3. Instrumentos financieros](https://github.com/jetxeberria/napar_lansare/wiki#3-instrumentos-financieros)  
   * [4. Sociedades](https://github.com/jetxeberria/napar_lansare/wiki#4-sociedades)  
+  * [5. Clusters](https://github.com/jetxeberria/napar_lansare/wiki#5-clusters)  
+  * [6. Medios](https://github.com/jetxeberria/napar_lansare/wiki#6-medios)  
 ---
 
 # Napar Lan-sare

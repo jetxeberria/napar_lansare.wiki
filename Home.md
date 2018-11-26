@@ -9,6 +9,7 @@
   * [4. Sociedades](https://github.com/jetxeberria/napar_lansare/wiki#4-sociedades)  
   * [5. Clusters](https://github.com/jetxeberria/napar_lansare/wiki#5-clusters)  
   * [6. Medios](https://github.com/jetxeberria/napar_lansare/wiki#6-medios)  
+  * [7. Colegios Profesionales](https://github.com/jetxeberria/napar_lansare/wiki#7-colegios-profesionales)  
 ---
 
 # Napar Lan-sare

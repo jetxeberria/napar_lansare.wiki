@@ -40,4 +40,4 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 
 ## 6. [Medios](https://github.com/jetxeberria/napar_lansare/wiki/6.-medios#index)
 - [NavarraCapital](https://github.com/jetxeberria/napar_lansare/wiki/6.-medios#61-navarra-capital)
-- NegociosEnNavarra
+- [NegociosEnNavarra](https://github.com/jetxeberria/napar_lansare/wiki/6.-medios#62-negocios-en-navarra)

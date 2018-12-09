@@ -64,3 +64,7 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 ## 7. [Colegios Profesionales](https://github.com/jetxeberria/napar_lansare/wiki/7.-Colegios-Profesionales#index)
 - [COIINA](https://github.com/jetxeberria/napar_lansare/wiki/7.-Colegios-Profesionales#71-coiina)
 - [CITI Navarra](https://github.com/jetxeberria/napar_lansare/wiki/7.-Colegios-Profesionales#72-citi-navarra)
+
+
+----
+[Go Up](URL)

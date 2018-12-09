@@ -67,4 +67,4 @@ Fuente: [NaStat - Nafarroako Estatistika Erakundea](https://administracionelectr
 
 
 ----
-[Go Up](URL)
+[Go Up](https://github.com/jetxeberria/napar_lansare/wiki#index)
